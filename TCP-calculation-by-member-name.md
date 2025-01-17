@@ -4,6 +4,7 @@
 
 A2 contains the member name to lookup
 
-Columns
-A = Name
-D = Character Power
+| Name         | Column |
+|--------------|--------|
+| Character Id | A      |
+| Stars        | D      |
