@@ -5,10 +5,11 @@ To check whether your alliance is ready to try those raids you will need to crea
 In cell A1 enter the character name, in cell 2 enter the query.
 
 For example this query will show Gear Tear and ISO levels for Northstar:
-`
+
+```
 Northstar
 =QUERY(Roster!A:W, "select A, G, N, O, P, Q, R where B='" & A31 & "'")
-`
+```
 
 | Header Name  | Header Column |
 |--------------|---------------|
