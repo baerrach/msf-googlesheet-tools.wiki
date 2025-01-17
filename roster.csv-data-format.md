@@ -1,27 +1,29 @@
 # Header Fields
-* Name 
-* Character Id 
-* Level 
-* Power 
-* Stars 
-* Red Stars 
-* Gear Tier 
-* Basic 
-* Special 
-* Ultimate 
-* Passive 
-* ISO Class 
-* ISO Matrix 
-* Striker
-* Fortifier 
-* Healer 
-* Raider 
-* Skirmisher 
-* ISO Health 
-* ISO Damage 
-* ISO Armor 
-* ISO Focus 
-* ISO Resist
+
+| Name         | Column |
+|--------------|--------|
+| Character Id | A      |
+| Level        | B      |
+| Power        | C      |
+| Stars        | D      |
+| Red Stars    | E      |
+| Gear Tier    | F      |
+| Basic        | G      |
+| Special      | H      |
+| Ultimate     | I      |
+| Passive      | J      |
+| ISO Class    | K      |
+| ISO Matrix   | L      |
+| Striker      | M      |
+| Fortifier    | N      |
+| Healer       | O      |
+| Raider       | P      |
+| Skirmisher   | Q      |
+| ISO Health   | R      |
+| ISO Damage   | S      |
+| ISO Armor    | T      |
+| ISO Focus    | U      |
+| ISO Resist   | V      |
 
 # Row Fields
 One row per Alliance Member per character providing all the data as listed in Header Fields.
