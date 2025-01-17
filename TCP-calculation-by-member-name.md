@@ -6,5 +6,5 @@ A2 contains the member name to lookup
 
 | Name         | Column |
 |--------------|--------|
-| Character Id | A      |
-| Stars        | D      |
+| Name         | A             |
+| Power        | D             |
