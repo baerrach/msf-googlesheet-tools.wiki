@@ -24,4 +24,5 @@
 * ISO Resist
 
 # Row Fields
-One row per Alliance Member per character providing all the data as listed in Header Fields
+One row per Alliance Member per character providing all the data as listed in Header Fields.
+None of the data rows are sorted, but the Names are all grouped together.
