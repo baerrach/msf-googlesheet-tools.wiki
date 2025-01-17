@@ -4,7 +4,7 @@
 
 A2 contains the member name to lookup
 
-| Name         | Column |
-|--------------|--------|
+| Header Name  | Header Column |
+|--------------|---------------|
 | Name         | A             |
 | Power        | D             |
