@@ -1,6 +1,7 @@
-
-`SpiderManNoir | GhostSpider | PeterBParker | PeniParker | SpiderManPavitr
-=QUERY(Roster!A:W, "select A, B, G, N, O, P, Q, R where B matches '" & A1 & "|" & B1 & "|" & C1 & "|" & D1 & "|" & E1 & "'")`
+```
+SpiderManNoir | GhostSpider | PeterBParker | PeniParker | SpiderManPavitr
+=QUERY(Roster!A:W, "select A, B, G, N, O, P, Q, R where B matches '" & A1 & "|" & B1 & "|" & C1 & "|" & D1 & "|" & E1 & "'")
+```
 
 
 Header Name | Header Column
