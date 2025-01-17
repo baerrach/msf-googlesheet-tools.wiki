@@ -15,5 +15,7 @@ Raider | Q
 Skirmisher | R
 
 Type the five names of the team in A1 to E1
+
 In A2 enter the query.
+
 The results will be alliance members with character Ids and their readiness data
