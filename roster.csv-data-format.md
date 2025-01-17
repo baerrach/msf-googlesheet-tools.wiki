@@ -23,11 +23,14 @@
 * ISO Focus 
 * ISO Resist
 
-ISO Levels (Striker, Fortifier, Healer, Raider, Skirmisher) are 
-* 1-5 for Green 
-* 6-10 for Blue
-* 11-13 for Purple 
-
 # Row Fields
 One row per Alliance Member per character providing all the data as listed in Header Fields.
 None of the data rows are sorted, but the Names are all grouped together.
+
+# Data Description
+
+## ISO Levels (Striker, Fortifier, Healer, Raider, Skirmisher)
+
+* 1-5 for Green 
+* 6-10 for Blue
+* 11-13 for Purple 
