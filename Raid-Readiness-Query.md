@@ -36,7 +36,7 @@ This will return everyone's roster with the follow data:
 | Raider       | Q             |
 | Skirmisher   | R             |
 
-In row 10, in the columns after the query the requirements will be calculate.
+In row 10, in the columns after the query the requirements will be calculated.
 
 In this example:
 * Column I is calculating Iso 3.1 requirements (a value of 11 or greater)
