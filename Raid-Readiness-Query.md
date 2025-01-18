@@ -17,7 +17,7 @@ In row 7 join all the character names from the H rows:
 
 This will be used in the query to match all the names from the roster.
 
-*Note*: Most raid analysis will require 5 teams, that is why we start at row 7. You will need to adjust `H1:H?` based on how many rows you need.
+*Note*: Most raid analysis will require 5 teams, that is why we start at row 7 so you can duplicate the tab and make minor modifications instead of starting from scratch each time. You will need to adjust `H1:H?` based on how many rows you need.
 
 In row 8 we build up the full query to use: `="select B, COUNT(B) where B matches '(" & A7 & ")' group by B"`
 
