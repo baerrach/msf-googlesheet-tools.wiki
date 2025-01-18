@@ -42,6 +42,7 @@ In this example:
 * Column I is calculating Iso 3.1 requirements (a value of 11 or greater)
 * Column J is calculating Iso 3.2 requirements (a value of 12 or greater)
 * Column K is calculating Iso 3.3 requirements (a value of 13 or greater)
+Unfortunately we have to check each iso type to see if any of them meet the requirements
 
 | I10                                          | J10                                          | K10                                          |
 |----------------------------------------------|----------------------------------------------|----------------------------------------------|
