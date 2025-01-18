@@ -42,19 +42,22 @@ In this example:
 * Column I is calculating Iso 3.1 requirements (a value of 11 or greater)
 * Column J is calculating Iso 3.2 requirements (a value of 12 or greater)
 * Column K is calculating Iso 3.3 requirements (a value of 13 or greater)
-Unfortunately we have to check each iso type to see if any of them meet the requirements
+
+Unfortunately we have to check each iso type to see if any of them meet the requirements.
 
 | I10                                          | J10                                          | K10                                          |
 |----------------------------------------------|----------------------------------------------|----------------------------------------------|
 | Iso 3.1                                      | Iso 3.2                                      | Iso 3.3                                      |
 | =OR(D11>=11,E11>=11,F11>=11,G11>=11,H11>=11) | =OR(D11>=12,E11>=12,F11>=12,G11>=12,H11>=12) | =OR(D11>=13,E11>=13,F11>=13,G11>=13,H11>=13) |
 
+You will need to copy and paste this formula down the columns for each row in the roster result.
+
 Over to the side the analysis is done.
 At O9 enter the team name, and in O10 the query `=QUERY($A$10:$J, "Select A, count(I) where I = TRUE and B matches '" & $H1 & "' group by A")`
 
 The result will show which people in your alliance have that team and the count of how many characters meet the requirements.
 
-Repeat this for each team that need analysis a couple of columns over.
+Repeat this for each team that needs analysis a couple of columns over.
 
 You'll want to repeat this again a few columns over, but using the queries:
 * Iso 3.2 `=QUERY($A$10:$K, "Select A, count(J) where J = TRUE and B matches '" & $H1 & "' group by A")`
