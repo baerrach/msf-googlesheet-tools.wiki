@@ -3,7 +3,7 @@ Create a new tab in your googlesheet.
 Enter the 5 character names that make up the team in columns A-E and put the team name in column F.
 Column H will join the character names together for use in the query later.
 
-For each team to query on add a new row with that data.
+Add a new row for each additional team.
 
 For example, the Spotlight II raids require Alpha Flight and Uncanny Avenger:
 
